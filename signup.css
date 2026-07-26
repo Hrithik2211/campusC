@@ -1,0 +1,344 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:linear-gradient(135deg,#DBEAFE,#F8FAFC);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+}
+
+/* =========================
+   MAIN
+========================= */
+
+main{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* =========================
+   SIGNUP CARD
+========================= */
+
+.signup-card{
+
+    width:450px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.logo h1{
+
+    color:#2563EB;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+.signup-card h2{
+
+    text-align:center;
+
+    color:#1E293B;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#64748B;
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+
+}
+
+/* =========================
+   INPUT GROUP
+========================= */
+
+.input-group{
+
+    margin-bottom:22px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#1E293B;
+
+    font-weight:500;
+
+}
+
+
+.input-group input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1.5px solid #CBD5E1;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    background:#fff;
+
+    transition:all .3s ease;
+
+}
+
+.input-group input:focus{
+
+    border-color:#2563EB;
+
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+
+}
+
+/* Error State */
+
+.input-group input.error{
+
+    border-color:#EF4444;
+
+    background:#FFF5F5;
+
+}
+
+/* Success State */
+
+.input-group input.success{
+
+    border-color:#22C55E;
+
+    background:#F0FDF4;
+
+}
+
+/* =========================
+   ERROR TEXT
+========================= */
+
+small{
+
+    display:block;
+
+    margin-top:6px;
+
+    color:#EF4444;
+
+    font-size:13px;
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563EB;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-top:10px;
+
+}
+
+button:hover{
+
+    background:#1D4ED8;
+
+}
+button:focus{
+
+    outline:none;
+
+    box-shadow:0 0 0 3px rgba(37,99,235,.25);
+
+}
+
+
+/* =========================
+   LOGIN LINK
+========================= */
+
+.login-link{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#64748B;
+
+}
+
+.login-link a{
+
+    color:#2563EB;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:480px){
+
+    .signup-card{
+
+        width:100%;
+
+        padding:30px 22px;
+
+    }
+
+    .logo h1{
+
+        font-size:1.6rem;
+
+    }
+
+    .signup-card h2{
+
+        font-size:1.5rem;
+
+    }
+
+}
+/* =========================
+   ERROR TEXT
+========================= */
+
+small{
+
+    display:block;
+
+    min-height:18px;
+
+    margin-top:6px;
+
+    color:#EF4444;
+
+    font-size:13px;
+
+    font-weight:500;
+
+}
+/* =========================
+   DIVIDER
+========================= */
+
+.divider{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:25px 0;
+
+}
+
+.divider p{
+
+    color:#64748B;
+
+    font-size:14px;
+
+    font-weight:500;
+
+    text-transform:uppercase;
+
+}

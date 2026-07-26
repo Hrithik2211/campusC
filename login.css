@@ -1,0 +1,362 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:linear-gradient(135deg,#DBEAFE,#F8FAFC);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:20px;
+
+}
+
+/* =========================
+   LOGIN CARD
+========================= */
+
+.login-card{
+
+    width:420px;
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.1);
+
+}
+
+.login-card h1{
+
+    font-size:2rem;
+
+    color:#1E293B;
+
+    margin-bottom:12px;
+
+}
+
+.subtitle{
+
+    color:#64748B;
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.input-group{
+
+    margin-bottom:22px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:500;
+
+    color:#1E293B;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1.5px solid #CBD5E1;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:all .3s ease;
+
+    background:#fff;
+
+}
+
+/* Focus */
+
+.input-group input:focus{
+
+    border-color:#2563EB;
+
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+
+}
+
+/* Error State */
+
+.input-group input.error{
+
+    border-color:#e63946;
+
+    background:#fff5f5;
+
+}
+
+/* Success State */
+
+.input-group input.success{
+
+    border-color:#2ecc71;
+
+    background:#f0fff4;
+
+}
+
+/* =========================
+   PASSWORD
+========================= */
+
+.password-box{
+
+    display:flex;
+
+    align-items:center;
+
+    border:1px solid #CBD5E1;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+.password-box input{
+
+    border:none;
+
+    flex:1;
+
+}
+
+.password-box input:focus{
+
+    box-shadow:none;
+
+}
+
+.password-box i{
+
+    padding:0 15px;
+
+    cursor:pointer;
+
+    color:#64748B;
+
+}
+
+/* =========================
+   OPTIONS
+========================= */
+
+.options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.remember{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+.remember label{
+
+    color:#475569;
+
+}
+
+.forgotPassword{
+
+    color:#2563EB;
+
+    font-weight:500;
+
+}
+
+.forgotPassword:hover{
+
+    text-decoration:underline;
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.login-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563EB;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.login-btn:hover{
+
+    background:#1D4ED8;
+
+}
+
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin:30px 0;
+
+}
+
+.divider span{
+
+    flex:1;
+
+    height:1px;
+
+    background:#CBD5E1;
+
+}
+
+.divider p{
+
+    color:#64748B;
+
+}
+
+/* =========================
+   SIGNUP
+========================= */
+
+.signup{
+
+    text-align:center;
+
+    color:#475569;
+
+}
+
+.signup a{
+
+    color:#2563EB;
+
+    font-weight:600;
+
+    text-decoration:none;
+
+}
+
+.signup a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:480px){
+
+    .login-card{
+
+        width:100%;
+
+        padding:30px 22px;
+
+    }
+
+    .login-card h1{
+
+        font-size:1.7rem;
+
+    }
+
+}
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+small{
+
+    display:block;
+
+    min-height:18px;
+
+    margin-top:6px;
+
+    color:#e63946;
+
+    font-size:13px;
+
+    font-weight:500;
+
+}

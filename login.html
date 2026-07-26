@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login UI</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.png" type="image/png">
+
+    <!-- Toastify CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-card">
+
+        <!-- Logo
+        <div class="logo">
+            <i class="fa-regular fa-sun"></i>
+        </div>
+        -->
+
+        <!-- Heading -->
+        <h1>Welcome to Campus Life</h1>
+
+        <p class="subtitle">
+            Sign in to discover upcoming events and stay connected with your campus
+        </p>
+
+        <!-- Login Form -->
+        <form id="loginForm">
+
+            <!-- Email -->
+            <div class="input-group">
+                <label for="mail-id">Email</label>
+
+                <input
+                    type="email"
+                    id="mail-id"
+                    placeholder="Enter your email"
+                    required>
+
+                <small id="emailError"></small>
+            </div>
+
+            <!-- Password -->
+            <div class="input-group">
+
+                <label for="password">Password</label>
+
+                <div class="password-box">
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="••••••"
+                        required>
+
+                    <i class="fa-regular fa-eye"></i>
+
+                </div>
+
+                <small id="passwordError"></small>
+
+            </div>
+
+            <!-- Remember Me -->
+            <div class="options">
+
+                <div class="remember">
+
+                    <input
+                        type="checkbox"
+                        checked>
+
+                    <label>Remember me</label>
+
+                </div>
+
+                <a href="#">
+                    <span class="forgotPassword">Forgot password</span>
+                </a>
+
+            </div>
+
+            <!-- Login Button -->
+            <button type="submit" class="login-btn">
+                Log In
+            </button>
+
+        </form>
+
+        <!-- Divider -->
+        <div class="divider">
+
+            <span></span>
+
+            <p>Or</p>
+
+            <span></span>
+
+        </div>
+
+        <!-- Signup -->
+        <p class="signup">
+
+            Don't have an account?
+
+            <a href="signup.html">Sign Up</a>
+
+        </p>
+
+    </div>
+
+    <!-- Toastify JS -->
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="login.js"></script>
+
+</body>
+</html>

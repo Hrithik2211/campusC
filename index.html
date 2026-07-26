@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Connect</title>
+
+    <!-- Google Fonts -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+        <!--favicon-->
+        <link rel="icon" href="favicon.png" type="image/png">
+
+        <link rel="stylesheet" href="index.css">
+        <script src="index.js"></script>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <!-- Logo -->
+
+    <a href="#home" class="logo">
+        CAMPUS CONNECT
+    </a>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#events">Upcoming Events</a></li>
+
+            <li><a href="#favorites">Favorites</a></li>
+
+            <li><a href="#about">About</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Search + User -->
+
+   <div class="nav-actions">
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search events...">
+
+    </div>
+
+    <a href="#" class="profile">
+        <i class="fa-solid fa-user"></i>
+    </a>
+
+</div>
+
+</header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero" id="home">
+
+            <p class="hero-greeting">
+                WELCOME TO CAMPUS CONNECT 🎓
+            </p>
+
+            <h1 class="hero-heading">
+
+                Discover Exciting College Events,
+                Workshops & Competitions
+
+            </h1>
+
+            <p class="hero-description">
+
+                Stay updated with technical workshops,
+                hackathons, sports events, cultural festivals,
+                seminars and much more happening across campus.
+
+            </p>
+
+            <button class="btn">
+                <a href="https://jssuninoida.edu.in/" target="_blank">Explore Events →</a>
+            </button>
+
+        </section>
+
+
+
+        <!-- ================= UPCOMING EVENTS ================= -->
+
+<!-- ================= UPCOMING EVENTS ================= -->
+
+<section class="featured-posts" id="events">
+
+    <h2 class="section-title">
+        Upcoming Events
+    </h2>
+
+    <div class="posts">
+
+        <!-- CARD 1 -->
+
+        <article class="post"
+            data-search="hackathon technical coding competition main auditorium">
+
+            <img src="hackathon.png" alt="Hackathon">
+
+            <div class="post-content">
+
+                <div class="event-title">
+
+                    <h3>Hackathon 2026</h3>
+
+                    <i class="fa-regular fa-star favourite"></i>
+
+                </div>
+
+                <p class="post-description">
+
+                    📅 <strong>25 August 2026</strong><br>
+
+                    📍 Main Auditorium
+
+                    <br><br>
+
+                    Participate in a 24-hour coding competition,
+                    solve real-world challenges and win exciting prizes.
+
+                </p>
+
+                <a href="#">
+
+                    Know More →
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- CARD 2 -->
+
+        <article class="post"
+            data-search="orientation freshers seminar hall welcome">
+
+            <img src="orientationPgm.png" alt="Orientation Program">
+
+            <div class="post-content">
+
+                <div class="event-title">
+
+                    <h3>Orientation Program</h3>
+
+                    <i class="fa-regular fa-star favourite"></i>
+
+                </div>
+
+                <p class="post-description">
+
+                    📅 <strong>18 August 2026</strong><br>
+
+                    📍 Seminar Hall
+
+                    <br><br>
+
+                    Welcome session for freshers to explore
+                    campus facilities, clubs and academic opportunities.
+
+                </p>
+
+                <a href="#">
+
+                    Know More →
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- CARD 3 -->
+
+        <article class="post"
+            data-search="ai workshop web development innovation lab artificial intelligence">
+
+            <img src="AI_workshop.png" alt="AI Workshop">
+
+            <div class="post-content">
+
+                <div class="event-title">
+
+                    <h3>AI & Web Development Workshop</h3>
+
+                    <i class="fa-regular fa-star favourite"></i>
+
+                </div>
+
+                <p class="post-description">
+
+                    📅 <strong>30 August 2026</strong><br>
+
+                    📍 Innovation Lab
+
+                    <br><br>
+
+                    Learn modern web technologies,
+                    Generative AI and build real-world applications.
+
+                </p>
+
+                <a href="#">
+
+                    Know More →
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- CARD 4 -->
+
+        <article class="post" data-search="sports football cricket badminton athletics sports meet">
+
+            <img src="sports.png" alt="Sports Meet">
+
+            <div class="post-content">
+
+                <div class="event-title">
+
+                    <h3>Annual Sports Meet</h3>
+
+                    <i class="fa-regular fa-star favourite"></i>
+
+                </div>
+
+                <p class="post-description">
+
+                    📅 <strong>5 September 2026</strong><br>
+
+                    📍 College Sports Ground
+
+                    <br><br>
+
+                    Participate in cricket, football,
+                    badminton, athletics and many more sports competitions.
+
+                </p>
+
+                <a href="#">
+
+                    Know More →
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- CARD 5 -->
+
+        <article class="post" data-search="cultural dance music fashion drama fest">
+
+            <img src="fest.png" alt="Cultural Fest">
+
+            <div class="post-content">
+
+                <div class="event-title">
+
+                    <h3>Cultural Fest</h3>
+
+                    <i class="fa-regular fa-star favourite"></i>
+
+                </div>
+
+                <p class="post-description">
+
+                    📅 <strong>15 September 2026</strong><br>
+
+                    📍 Open Amphitheatre
+
+                    <br><br>
+
+                    Enjoy music, dance performances,
+                    drama, fashion show, food stalls and competitions.
+
+                </p>
+
+                <a href="#">
+
+                    Know More →
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- CARD 6 -->
+
+        <article class="post" data-search="career seminar placements internship conference">
+
+            <img src="careerGuidance.png" alt="Career Seminar">
+
+            <div class="post-content">
+
+                <div class="event-title">
+
+                    <h3>Career Guidance Seminar</h3>
+
+                    <i class="fa-regular fa-star favourite"></i>
+
+                </div>
+
+                <p class="post-description">
+
+                    📅 <strong>20 September 2026</strong><br>
+
+                    📍 Conference Hall
+
+                    <br><br>
+
+                    Meet industry professionals and learn
+                    about internships, placements and career planning.
+
+                </p>
+
+                <a href="#">
+
+                    Know More →
+
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <button class="btn">
+
+        View All Events →
+
+    </button>
+
+</section>
+
+
+
+<!-- ================= FAVORITES ================= -->
+
+<section class="favorites" id="favorites">
+
+    <h2 class="section-title">
+
+        Favorite Events
+
+    </h2>
+
+    <p class="favorite-text">
+
+        Click the ⭐ icon on any event card to add it here.
+
+    </p>
+
+    <div id="favoriteContainer">
+
+        <p class="empty">
+
+            No favorite events yet.
+
+        </p>
+
+    </div>
+
+</section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <h3>
+
+                    Campus Connect
+
+                </h3>
+
+                <p>
+
+                    Discover • Explore • Participate
+
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#home">
+
+                    Home
+
+                </a>
+
+                <a href="#events">
+
+                    Events
+
+                </a>
+
+                <a href="#favorites">
+
+                    Favorites
+
+                </a>
+
+                <a href="#about">
+
+                    About
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+
+            © 2026 Campus Connect. All Rights Reserved.
+
+        </p>
+
+        <p>
+
+            Designed & Developed by
+            <strong>Anushka Aggarwal</strong>
+
+        </p>
+
+    </footer>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

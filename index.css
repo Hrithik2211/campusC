@@ -1,0 +1,1099 @@
+/* ======================================================
+                    GOOGLE FONTS
+====================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/* ======================================================
+                    COLOR PALETTE
+====================================================== */
+
+:root{
+
+    --primary:#2563EB;
+    --primary-dark:#1D4ED8;
+
+    --secondary:#EFF6FF;
+
+    --background:#F8FAFC;
+
+    --card:#FFFFFF;
+
+    --text:#1E293B;
+
+    --light-text:#64748B;
+
+    --border:#E2E8F0;
+
+    --favorite:#FACC15;
+
+    --shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+
+/* ======================================================
+                        RESET
+====================================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+    background:var(--background);
+    color:var(--text);
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+
+/* ======================================================
+                    COMMON UTILITIES
+====================================================== */
+
+.hidden{
+
+    display:none !important;
+
+}
+
+section{
+
+    scroll-margin-top:100px;
+
+}
+
+
+/* ======================================================
+                        HEADER
+====================================================== */
+
+.header{
+
+    position:sticky;
+    top:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:rgba(255,255,255,.95);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+
+    z-index:1000;
+
+}
+
+
+/* ======================================================
+                        LOGO
+====================================================== */
+
+.logo{
+
+    font-size:1.9rem;
+    font-weight:700;
+
+    color:var(--primary);
+
+    letter-spacing:1px;
+
+}
+
+
+/* ======================================================
+                        NAVBAR
+====================================================== */
+
+.navbar ul{
+
+    display:flex;
+    gap:35px;
+
+}
+
+.navbar a{
+
+    color:var(--text);
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.navbar a:hover{
+
+    color:var(--primary);
+
+}
+
+.navbar a.active{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+
+/* ======================================================
+                    SEARCH BAR
+====================================================== */
+
+.nav-actions{
+
+    display:flex;
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.search-box{
+
+    display:flex;
+    align-items:center;
+
+    gap:10px;
+
+    background:white;
+
+    border:1px solid var(--border);
+
+    padding:10px 18px;
+
+    border-radius:40px;
+
+    box-shadow:0 3px 8px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+}
+
+.search-box:focus-within{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.15);
+
+}
+
+.search-box input{
+
+    border:none;
+    outline:none;
+
+    background:transparent;
+
+    width:180px;
+
+    font-size:15px;
+
+    color:var(--text);
+
+}
+
+.search-box input::placeholder{
+
+    color:var(--light-text);
+
+}
+
+.search-box i{
+
+    color:var(--light-text);
+
+}
+
+
+/* ======================================================
+                    PROFILE ICON
+====================================================== */
+
+.profile{
+
+    font-size:22px;
+
+    color:var(--text);
+
+    transition:.3s;
+
+}
+
+.profile:hover{
+
+    color:var(--primary);
+
+}
+
+
+/* ======================================================
+                    HERO SECTION
+====================================================== */
+
+.hero{
+
+    min-height:88vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    gap:1.5rem;
+
+    padding:0 8%;
+
+    background:
+
+    linear-gradient(
+
+        to right,
+
+        rgba(248,250,252,.95),
+
+        rgba(248,250,252,.75),
+
+        rgba(248,250,252,.20)
+
+    ),
+
+    url("images/hero_bg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    border-radius:0 0 35px 35px;
+
+}
+
+
+/* ======================================================
+                GREETING MESSAGE
+====================================================== */
+
+.greeting{
+
+    color:var(--primary);
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+}
+
+
+/* ======================================================
+                    USER NAME
+====================================================== */
+
+.welcome-user{
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    color:var(--text);
+
+    margin-bottom:10px;
+
+}
+
+
+/* ======================================================
+                    HERO TEXT
+====================================================== */
+
+.hero-heading{
+
+    font-size:3rem;
+
+    max-width:760px;
+
+    line-height:1.15;
+
+}
+
+.hero-description{
+
+    max-width:620px;
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    color:var(--light-text);
+
+}
+
+
+/* ======================================================
+                        BUTTON
+====================================================== */
+
+.btn{
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    width:fit-content;
+
+    padding:14px 30px;
+
+    margin-top:1rem;
+
+    border:none;
+    border-radius:10px;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:1rem;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 8px 18px rgba(37,99,235,.25);
+
+}
+
+.btn:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-4px) scale(1.02);
+
+}
+/* ======================================================
+                    SECTION TITLE
+====================================================== */
+
+.section-title{
+
+    font-size:2.4rem;
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    color:var(--text);
+
+    position:relative;
+
+}
+
+.section-title::after{
+
+    content:"";
+
+    width:70px;
+
+    height:4px;
+
+    background:var(--primary);
+
+    display:block;
+
+    margin:15px auto;
+
+    border-radius:10px;
+
+}
+
+
+/* ======================================================
+                EVENT COUNTER
+====================================================== */
+
+.event-counter{
+
+    text-align:center;
+
+    font-size:1rem;
+
+    font-weight:500;
+
+    color:var(--light-text);
+
+    margin-bottom:30px;
+
+}
+
+
+/* ======================================================
+                NO RESULT MESSAGE
+====================================================== */
+
+.no-result{
+
+    text-align:center;
+
+    font-size:1.1rem;
+
+    color:var(--light-text);
+
+    margin-top:30px;
+
+}
+
+
+/* ======================================================
+                EVENTS SECTION
+====================================================== */
+
+.featured-posts{
+
+    padding:90px 8%;
+
+}
+
+.posts{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+
+/* ======================================================
+                    EVENT CARD
+====================================================== */
+
+.post{
+
+    background:var(--card);
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+    transition:transform .35s ease,
+               box-shadow .35s ease;
+
+}
+
+.post:hover{
+
+    transform:translateY(-8px) scale(1.02);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+}
+
+
+/* ======================================================
+                    EVENT IMAGE
+====================================================== */
+
+.post img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    transition:transform .4s ease;
+
+}
+
+.post:hover img{
+
+    transform:scale(1.05);
+
+}
+
+
+/* ======================================================
+                    CARD CONTENT
+====================================================== */
+
+.post-content{
+
+    padding:22px;
+
+}
+
+.event-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:18px;
+
+}
+
+.post-content h3{
+
+    font-size:1.3rem;
+
+    color:var(--text);
+
+}
+
+.post-description{
+
+    line-height:1.8;
+
+    color:var(--light-text);
+
+    margin-bottom:20px;
+
+}
+
+
+/* ======================================================
+                    FAVORITE STAR
+====================================================== */
+
+.favourite{
+
+    font-size:23px;
+
+    color:#C7CBD1;
+
+    cursor:pointer;
+
+    transition:transform .3s,
+               color .3s;
+
+}
+
+.favourite:hover{
+
+    transform:scale(1.2);
+
+}
+
+.favourite.active{
+
+    color:var(--favorite);
+
+}
+
+
+/* ======================================================
+                    KNOW MORE LINK
+====================================================== */
+
+.post-content a{
+
+    display:inline-block;
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.post-content a:hover{
+
+    color:var(--primary-dark);
+
+    transform:translateX(6px);
+
+}
+
+
+/* ======================================================
+                FAVORITES SECTION
+====================================================== */
+
+.favorites{
+
+    padding:80px 8%;
+
+    background:white;
+
+}
+
+.favorite-text{
+
+    text-align:center;
+
+    color:var(--light-text);
+
+    margin-bottom:35px;
+
+}
+
+#favoriteContainer{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+
+    gap:25px;
+
+}
+
+
+/* ======================================================
+                EMPTY FAVORITES
+====================================================== */
+
+.empty{
+
+    text-align:center;
+
+    color:var(--light-text);
+
+    font-size:1.1rem;
+
+    padding:25px;
+
+}
+/* ======================================================
+                    ABOUT SECTION
+====================================================== */
+
+.about-me{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:60px;
+
+    padding:90px 8%;
+
+    background:var(--secondary);
+
+}
+
+.about-me img{
+
+    width:380px;
+
+    height:380px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    transition:transform .4s ease;
+
+}
+
+.about-me img:hover{
+
+    transform:scale(1.03);
+
+}
+
+.about-content{
+
+    flex:1;
+
+}
+
+.about-content h2{
+
+    font-size:2.6rem;
+
+    color:var(--text);
+
+    margin-bottom:25px;
+
+}
+
+.about-content p{
+
+    font-size:1.05rem;
+
+    line-height:1.9;
+
+    color:var(--light-text);
+
+    margin-bottom:20px;
+
+}
+
+
+/* ======================================================
+                        FOOTER
+====================================================== */
+
+.footer{
+
+    background:#0F172A;
+
+    color:white;
+
+    padding:50px 8%;
+
+    text-align:center;
+
+}
+
+.footer-content{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+    margin-bottom:30px;
+
+}
+
+.footer-content h3{
+
+    font-size:1.7rem;
+
+}
+
+.footer-links{
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+.footer-links a{
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover{
+
+    color:#93C5FD;
+
+}
+
+.footer hr{
+
+    border:none;
+
+    height:1px;
+
+    background:rgba(255,255,255,.2);
+
+    margin:25px 0;
+
+}
+
+.footer p{
+
+    color:#CBD5E1;
+
+    margin-top:8px;
+
+}
+
+
+/* ======================================================
+                    CUSTOM SCROLLBAR
+====================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F1F5F9;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary-dark);
+
+}
+
+
+/* ======================================================
+                    ANIMATIONS
+====================================================== */
+
+.post,
+.about-me img{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ======================================================
+                RESPONSIVE - TABLET
+====================================================== */
+
+@media(max-width:992px){
+
+    .hero-heading{
+
+        font-size:2.7rem;
+
+    }
+
+    .posts{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .about-me{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .about-content{
+
+        text-align:center;
+
+    }
+
+}
+
+
+/* ======================================================
+                RESPONSIVE - MOBILE
+====================================================== */
+
+@media(max-width:768px){
+
+    .header{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .navbar ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:18px;
+
+    }
+
+    .nav-actions{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .search-box{
+
+        width:100%;
+
+        max-width:320px;
+
+    }
+
+    .search-box input{
+
+        width:100%;
+
+    }
+
+    .hero{
+
+        text-align:center;
+
+        align-items:center;
+
+        padding:80px 8%;
+
+    }
+
+    .welcome-user{
+
+        font-size:1.8rem;
+
+    }
+
+    .hero-heading{
+
+        font-size:2.2rem;
+
+    }
+
+    .hero-description{
+
+        max-width:100%;
+
+    }
+
+    .btn{
+
+        align-self:center;
+
+    }
+
+    .posts{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .about-me img{
+
+        width:260px;
+
+        height:260px;
+
+    }
+
+    .footer-content{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+
+
+/* ======================================================
+                SMALL MOBILE
+====================================================== */
+
+@media(max-width:480px){
+
+    .logo{
+
+        font-size:1.5rem;
+
+    }
+
+    .hero-heading{
+
+        font-size:1.9rem;
+
+    }
+
+    .welcome-user{
+
+        font-size:1.5rem;
+
+    }
+
+    .section-title{
+
+        font-size:2rem;
+
+    }
+
+    .post-content{
+
+        padding:18px;
+
+    }
+
+}
